@@ -1,0 +1,154 @@
+[
+  {
+    "instruction": "Based on the patient records, explain diabetes management.",
+    "output": "Patient Veronica Bowman, Age 37, Female. Medical Conditions: Diabetes mellitus type 2 (since 2006), chronic_kidney_disease (since 2006), Major depressive disorder (since 2012). Current Medications: Metformin (500mg twice daily), Insulin (as directed). Recent Observations: blood_pressure: 132/77, weight: 213 lbs, blood_pressure: 133/85, weight: 230 lbs, blood_pressure: 117/83"
+  },
+  {
+    "instruction": "Based on the patient records, explain diabetes management.",
+    "output": "Patient: Veronica Bowman. Condition: Diabetes mellitus type 2. Status: active. Onset: 2006-08-17. Related findings: blood_pressure: 121/80, weight: 210 lbs, blood_pressure: 122/84. Treatment: Metformin (500mg twice daily), Insulin (as directed)"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient: Veronica Bowman. Condition: chronic_kidney_disease. Status: active. Onset: 2006-03-31"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient: Veronica Bowman. Condition: Major depressive disorder. Status: active. Onset: 2012-01-09"
+  },
+  {
+    "instruction": "Based on the patient records, explain diabetes management.",
+    "output": "Patient Megan Parsons, Age 39, Female. Medical Conditions: Diabetes mellitus type 2 (since 2007). Current Medications: Metformin (500mg twice daily), Insulin (as directed). Recent Observations: blood_pressure: 111/80, weight: 241 lbs, blood_pressure: 119/81, weight: 187 lbs, hba1c: 9.7 %"
+  },
+  {
+    "instruction": "Based on the patient records, explain diabetes management.",
+    "output": "Patient: Megan Parsons. Condition: Diabetes mellitus type 2. Status: active. Onset: 2007-12-23. Related findings: blood_pressure: 111/80, weight: 241 lbs, blood_pressure: 119/81. Treatment: Metformin (500mg twice daily), Insulin (as directed)"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient Paul Ray, Age 21, Male. Medical Conditions: obesity (since 2012), Hypertensive disorder (since 2008), Asthma (since 2010). Current Medications: Lisinopril (10mg daily). Recent Observations: blood_pressure: 179/92, blood_pressure: 115/78, weight: 211 lbs, blood_pressure: 128/77, weight: 173 lbs"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient: Paul Ray. Condition: obesity. Status: active. Onset: 2012-12-19"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient: Paul Ray. Condition: Hypertensive disorder. Status: active. Onset: 2008-05-26"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient: Paul Ray. Condition: Asthma. Status: active. Onset: 2010-07-12"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient Amber Blair, Age 64, Female. Medical Conditions: Major depressive disorder (since 2022), heart_disease (since 2022), Hypertensive disorder (since 2008). Current Medications: Lisinopril (10mg daily). Recent Observations: blood_pressure: 128/87, weight: 164 lbs, blood_pressure: 146/102, blood_pressure: 127/79, weight: 149 lbs"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient: Amber Blair. Condition: Major depressive disorder. Status: active. Onset: 2022-08-14"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient: Amber Blair. Condition: heart_disease. Status: active. Onset: 2022-01-09"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient: Amber Blair. Condition: Hypertensive disorder. Status: active. Onset: 2008-09-17"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient Richard Morgan, Age 77, Female. Medical Conditions: heart_disease (since 2017). Recent Observations: blood_pressure: 135/85, weight: 237 lbs, blood_pressure: 123/71, weight: 212 lbs, blood_pressure: 139/76"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient: Richard Morgan. Condition: heart_disease. Status: active. Onset: 2017-10-25"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient Brenda Hurst, Age 66, Female. Medical Conditions: Hypertensive disorder (since 2022). Current Medications: Lisinopril (10mg daily). Recent Observations: blood_pressure: 160/103, blood_pressure: 170/92, blood_pressure: 123/84, weight: 169 lbs, blood_pressure: 124/86"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient: Brenda Hurst. Condition: Hypertensive disorder. Status: active. Onset: 2022-03-14"
+  },
+  {
+    "instruction": "Based on the patient records, explain diabetes management.",
+    "output": "Patient Frank Gray, Age 88, Male. Medical Conditions: Diabetes mellitus type 2 (since 2018), Hypertensive disorder (since 2007), obesity (since 2009), heart_disease (since 2018). Current Medications: Metformin (500mg twice daily), Insulin (as directed), Lisinopril (10mg daily). Recent Observations: blood_pressure: 157/103, blood_pressure: 130/74, weight: 203 lbs, blood_pressure: 136/73, weight: 19..."
+  },
+  {
+    "instruction": "Based on the patient records, explain diabetes management.",
+    "output": "Patient: Frank Gray. Condition: Diabetes mellitus type 2. Status: active. Onset: 2018-07-27. Related findings: blood_pressure: 136/73, weight: 199 lbs, blood_pressure: 130/74. Treatment: Metformin (500mg twice daily), Insulin (as directed)"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient: Frank Gray. Condition: Hypertensive disorder. Status: active. Onset: 2007-02-07"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient: Frank Gray. Condition: obesity. Status: active. Onset: 2009-02-09"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient: Frank Gray. Condition: heart_disease. Status: active. Onset: 2018-01-22"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient Chelsea Hernandez, Age 32, Female. Medical Conditions: arthritis (since 2023), heart_disease (since 2019), Hypertensive disorder (since 2006). Current Medications: Lisinopril (10mg daily). Recent Observations: blood_pressure: 113/85, weight: 216 lbs, blood_pressure: 149/99, blood_pressure: 113/71, weight: 170 lbs"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient: Chelsea Hernandez. Condition: arthritis. Status: active. Onset: 2023-04-02"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient: Chelsea Hernandez. Condition: heart_disease. Status: active. Onset: 2019-04-16"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient: Chelsea Hernandez. Condition: Hypertensive disorder. Status: active. Onset: 2006-04-20"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient Andrew Hickman, Age 62, Female. Medical Conditions: Major depressive disorder (since 2011), arthritis (since 2015). Recent Observations: blood_pressure: 129/83, weight: 175 lbs, blood_pressure: 135/71, weight: 149 lbs, blood_pressure: 130/82"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient: Andrew Hickman. Condition: Major depressive disorder. Status: active. Onset: 2011-07-07"
+  },
+  {
+    "instruction": "Describe the medical conditions found in these patient records.",
+    "output": "Patient: Andrew Hickman. Condition: arthritis. Status: active. Onset: 2015-06-22"
+  },
+  {
+    "instruction": "What is diabetes mellitus?",
+    "output": "Diabetes mellitus is a chronic metabolic disorder characterized by persistently high blood sugar levels due to insufficient insulin production or ineffective insulin utilization. It can lead to serious complications including heart disease, stroke, kidney damage, and nerve damage. Management typically involves lifestyle modifications, oral medications (metformin), insulin therapy, and regular blood sugar monitoring."
+  },
+  {
+    "instruction": "Explain hypertension in simple terms.",
+    "output": "Hypertension, or high blood pressure, is a condition where the force of blood against artery walls is consistently too high. Normal blood pressure is less than 120/80 mmHg. Hypertension can damage blood vessels and increase risk of heart disease and stroke. Management includes lifestyle changes (diet, exercise, weight loss), and medications (ACE inhibitors, beta-blockers, diuretics)."
+  },
+  {
+    "instruction": "What are vital signs?",
+    "output": "Vital signs are measurements of basic body functions that provide essential information about a patient's physiological status. They include: blood pressure (force of blood against artery walls, measured in mmHg), heart rate (pulse, beats per minute), respiratory rate (breaths per minute), temperature (body heat, normally 98.6\u00b0F or 37\u00b0C), and oxygen saturation (percentage of hemoglobin saturated with oxygen, normally >95%)."
+  },
+  {
+    "instruction": "What is asthma?",
+    "output": "Asthma is a chronic respiratory condition characterized by inflammation and narrowing of the airways. Symptoms include wheezing, shortness of breath, chest tightness, and coughing, especially at night or early morning. Common triggers include allergens (pollen, dust mites, pet dander), respiratory infections, exercise, cold air, and smoke. Management involves avoiding triggers, quick-relief medications (albuterol), and long-term control medications (inhaled corticosteroids)."
+  },
+  {
+    "instruction": "What is a FHIR bundle?",
+    "output": "A FHIR bundle is a collection of FHIR resources packaged together for transmission. Bundles can represent search results, history, or documents. They contain patient data, conditions, observations, medications, and other healthcare information in a standardized format. FHIR (Fast Healthcare Interoperability Resources) is a standard for health care data exchange that improves interoperability between different healthcare systems."
+  },
+  {
+    "instruction": "How is blood pressure measured?",
+    "output": "Blood pressure is measured using a sphygmomanometer, typically with an inflatable cuff placed around the upper arm and a pressure gauge. The measurement produces two numbers: systolic pressure (pressure during heartbeats) over diastolic pressure (pressure between heartbeats). Normal blood pressure is less than 120/80 mmHg. Elevated readings may indicate hypertension, which requires medical attention."
+  },
+  {
+    "instruction": "What are common symptoms of heart disease?",
+    "output": "Common symptoms of heart disease include: chest pain or discomfort (angina), shortness of breath, fatigue, irregular heartbeat (arrhythmia), swelling in legs/ankles/feet (edema), dizziness, and fainting. Some people may have no symptoms until a heart attack occurs. Risk factors include high blood pressure, high cholesterol, smoking, diabetes, obesity, and family history."
+  },
+  {
+    "instruction": "Explain the difference between type 1 and type 2 diabetes.",
+    "output": "Type 1 diabetes is an autoimmune condition where the pancreas produces little or no insulin, usually diagnosed in childhood or young adulthood. It requires lifelong insulin therapy. Type 2 diabetes occurs when the body becomes resistant to insulin or doesn't produce enough insulin, often related to lifestyle factors like obesity and inactivity. It can often be managed with oral medications, diet, and exercise, though some patients eventually need insulin."
+  }
+]

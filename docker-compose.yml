@@ -1,0 +1,66 @@
+version: '3.8'
+
+services:
+  # Main application service
+  healthcare-rag-ai:
+    image: healthcare-rag-main
+    container_name: healthcare-rag-ai
+    volumes:
+      # Mount data directory for persistence
+      - ./data:/app/data
+      # Mount logs for debugging
+      - ./logs:/app/logs
+    environment:
+      - PYTHONPATH=/app
+      - PYTHONUNBUFFERED=1
+      - LLM_SERVICE_URL=http://llm-service:5001
+    ports:
+      # For CLI application (no web interface needed)
+      - "8501:8501"
+    command: python demo.py
+    healthcheck:
+      test: ["CMD", "python", "-c", "import sys; sys.path.insert(0, 'src'); from config import *; print('OK')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    restart: unless-stopped
+    depends_on:
+      llm-service:
+        condition: service_healthy
+
+  # Separate LLM service
+  llm-service:
+    image: healthcare-llm-qwen
+    container_name: healthcare-llm-service
+    environment:
+      - PYTHONPATH=/app
+      - PYTHONUNBUFFERED=1
+      - PORT=5001
+      - HOST=0.0.0.0
+    ports:
+      - "5001:5001"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5001/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    restart: unless-stopped
+
+  # Optional: Testing service
+  test-runner:
+    build: .
+    container_name: healthcare-rag-test
+    volumes:
+      - ./data:/app/data
+      - ./test_reports:/app/test_reports
+    environment:
+      - PYTHONPATH=/app
+      - PYTHONUNBUFFERED=1
+    command: python run_component5_tests.py
+    profiles:
+      - test
+    depends_on:
+      - healthcare-rag-ai
+      - llm-service

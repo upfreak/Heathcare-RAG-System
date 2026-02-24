@@ -1,0 +1,42 @@
+# FHIR RAG Healthcare AI - LLM Service Dockerfile
+# Component 6: Deployment and Documentation - Microservices Architecture
+
+FROM python:3.10
+
+# Set environment variables
+ENV PYTHONUNBUFFERED=1
+ENV PYTHONPATH=/app
+ENV DEBIAN_FRONTEND=noninteractive
+
+# Install system dependencies
+RUN apt-get update && apt-get install -y \
+    build-essential \
+    curl \
+    git \
+    && rm -rf /var/lib/apt/lists/*
+
+# Create app directory
+WORKDIR /app
+
+# Install Python dependencies for LLM service with transformers support
+RUN pip install --no-cache-dir --upgrade pip
+
+RUN pip install --no-cache-dir flask flask-cors requests pandas numpy
+
+RUN pip install --no-cache-dir torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+
+RUN pip install --no-cache-dir transformers accelerate bitsandbytes peft datasets tiktoken einops transformers-stream-generator
+
+# Copy application code
+COPY src/ ./src/
+COPY llm_service.py .
+
+# Health check for LLM service
+HEALTHCHECK --interval=30s --timeout=10s --start-period=10s --retries=3 \
+    CMD curl -f http://localhost:5001/health || exit 1
+
+# Expose port for LLM service
+EXPOSE 5001
+
+# Default command - run the LLM service
+CMD ["python", "llm_service.py"]

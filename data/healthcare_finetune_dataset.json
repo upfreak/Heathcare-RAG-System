@@ -1,0 +1,226 @@
+[
+  {
+    "instruction": "Tell me about diabetes from the patient records.",
+    "output": "Patient Veronica Bowman, Age 37, Female. Medical Conditions: Diabetes mellitus type 2 (since 2006), chronic_kidney_disease (since 2006), Major depressive disorder (since 2012). Current Medications: Metformin (500mg twice daily), Insulin (as directed). Recent Observations: blood_pressure: 132/77, weight: 213 lbs, blood_pressure: 133/85, weight: 230 lbs, blood_pressure: 117/83"
+  },
+  {
+    "instruction": "Tell me about diabetes from the patient records.",
+    "output": "Patient: Veronica Bowman. Condition: Diabetes mellitus type 2. Status: active. Onset: 2006-08-17. Related findings: blood_pressure: 121/80, weight: 210 lbs, blood_pressure: 122/84. Treatment: Metformin (500mg twice daily), Insulin (as directed)"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Veronica Bowman. Condition: chronic_kidney_disease. Status: active. Onset: 2006-03-31"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Veronica Bowman. Condition: Major depressive disorder. Status: active. Onset: 2012-01-09"
+  },
+  {
+    "instruction": "Tell me about diabetes from the patient records.",
+    "output": "Patient Megan Parsons, Age 39, Female. Medical Conditions: Diabetes mellitus type 2 (since 2007). Current Medications: Metformin (500mg twice daily), Insulin (as directed). Recent Observations: blood_pressure: 111/80, weight: 241 lbs, blood_pressure: 119/81, weight: 187 lbs, hba1c: 9.7 %"
+  },
+  {
+    "instruction": "Tell me about diabetes from the patient records.",
+    "output": "Patient: Megan Parsons. Condition: Diabetes mellitus type 2. Status: active. Onset: 2007-12-23. Related findings: blood_pressure: 111/80, weight: 241 lbs, blood_pressure: 119/81. Treatment: Metformin (500mg twice daily), Insulin (as directed)"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient Paul Ray, Age 21, Male. Medical Conditions: obesity (since 2012), Hypertensive disorder (since 2008), Asthma (since 2010). Current Medications: Lisinopril (10mg daily). Recent Observations: blood_pressure: 179/92, blood_pressure: 115/78, weight: 211 lbs, blood_pressure: 128/77, weight: 173 lbs"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Paul Ray. Condition: obesity. Status: active. Onset: 2012-12-19"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Paul Ray. Condition: Hypertensive disorder. Status: active. Onset: 2008-05-26"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Paul Ray. Condition: Asthma. Status: active. Onset: 2010-07-12"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient Amber Blair, Age 64, Female. Medical Conditions: Major depressive disorder (since 2022), heart_disease (since 2022), Hypertensive disorder (since 2008). Current Medications: Lisinopril (10mg daily). Recent Observations: blood_pressure: 128/87, weight: 164 lbs, blood_pressure: 146/102, blood_pressure: 127/79, weight: 149 lbs"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Amber Blair. Condition: Major depressive disorder. Status: active. Onset: 2022-08-14"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Amber Blair. Condition: heart_disease. Status: active. Onset: 2022-01-09"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Amber Blair. Condition: Hypertensive disorder. Status: active. Onset: 2008-09-17"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient Richard Morgan, Age 77, Female. Medical Conditions: heart_disease (since 2017). Recent Observations: blood_pressure: 135/85, weight: 237 lbs, blood_pressure: 123/71, weight: 212 lbs, blood_pressure: 139/76"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Richard Morgan. Condition: heart_disease. Status: active. Onset: 2017-10-25"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient Brenda Hurst, Age 66, Female. Medical Conditions: Hypertensive disorder (since 2022). Current Medications: Lisinopril (10mg daily). Recent Observations: blood_pressure: 160/103, blood_pressure: 170/92, blood_pressure: 123/84, weight: 169 lbs, blood_pressure: 124/86"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Brenda Hurst. Condition: Hypertensive disorder. Status: active. Onset: 2022-03-14"
+  },
+  {
+    "instruction": "Tell me about diabetes from the patient records.",
+    "output": "Patient Frank Gray, Age 88, Male. Medical Conditions: Diabetes mellitus type 2 (since 2018), Hypertensive disorder (since 2007), obesity (since 2009), heart_disease (since 2018). Current Medications: Metformin (500mg twice daily), Insulin (as directed), Lisinopril (10mg daily). Recent Observations: blood_pressure: 157/103, blood_pressure: 130/74, weight: 203 lbs, blood_pressure: 136/73, weight: 199 lbs"
+  },
+  {
+    "instruction": "Tell me about diabetes from the patient records.",
+    "output": "Patient: Frank Gray. Condition: Diabetes mellitus type 2. Status: active. Onset: 2018-07-27. Related findings: blood_pressure: 136/73, weight: 199 lbs, blood_pressure: 130/74. Treatment: Metformin (500mg twice daily), Insulin (as directed)"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Frank Gray. Condition: Hypertensive disorder. Status: active. Onset: 2007-02-07"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Frank Gray. Condition: obesity. Status: active. Onset: 2009-02-09"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Frank Gray. Condition: heart_disease. Status: active. Onset: 2018-01-22"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient Chelsea Hernandez, Age 32, Female. Medical Conditions: arthritis (since 2023), heart_disease (since 2019), Hypertensive disorder (since 2006). Current Medications: Lisinopril (10mg daily). Recent Observations: blood_pressure: 113/85, weight: 216 lbs, blood_pressure: 149/99, blood_pressure: 113/71, weight: 170 lbs"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Chelsea Hernandez. Condition: arthritis. Status: active. Onset: 2023-04-02"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Chelsea Hernandez. Condition: heart_disease. Status: active. Onset: 2019-04-16"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Chelsea Hernandez. Condition: Hypertensive disorder. Status: active. Onset: 2006-04-20"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient Andrew Hickman, Age 62, Female. Medical Conditions: Major depressive disorder (since 2011), arthritis (since 2015). Recent Observations: blood_pressure: 129/83, weight: 175 lbs, blood_pressure: 135/71, weight: 149 lbs, blood_pressure: 130/82"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Andrew Hickman. Condition: Major depressive disorder. Status: active. Onset: 2011-07-07"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Andrew Hickman. Condition: arthritis. Status: active. Onset: 2015-06-22"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient Shelby Byrd, Age 39, Female. Medical Conditions: Asthma (since 2011), obesity (since 2007), arthritis (since 2006). Recent Observations: blood_pressure: 110/76, weight: 206 lbs, blood_pressure: 122/82, weight: 156 lbs, blood_pressure: 129/88"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Shelby Byrd. Condition: Asthma. Status: active. Onset: 2011-07-21"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Shelby Byrd. Condition: obesity. Status: active. Onset: 2007-03-17"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Shelby Byrd. Condition: arthritis. Status: active. Onset: 2006-08-17"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient Jennifer Harris, Age 58, Female. Medical Conditions: heart_disease (since 2018), Hypertensive disorder (since 2021), Major depressive disorder (since 2008). Current Medications: Lisinopril (10mg daily). Recent Observations: blood_pressure: 140/88, weight: 190 lbs, blood_pressure: 122/79, weight: 233 lbs, blood_pressure: 178/100"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Jennifer Harris. Condition: heart_disease. Status: active. Onset: 2018-04-05"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Jennifer Harris. Condition: Hypertensive disorder. Status: active. Onset: 2021-12-20"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Jennifer Harris. Condition: Major depressive disorder. Status: active. Onset: 2008-08-08"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient John Leblanc, Age 48, Male. Medical Conditions: Hypertensive disorder (since 2022). Current Medications: Lisinopril (10mg daily). Recent Observations: blood_pressure: 150/92, blood_pressure: 119/72, weight: 223 lbs, blood_pressure: 164/107, blood_pressure: 112/81"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: John Leblanc. Condition: Hypertensive disorder. Status: active. Onset: 2022-11-13"
+  },
+  {
+    "instruction": "Tell me about diabetes from the patient records.",
+    "output": "Patient Jeremy Johnson, Age 76, Female. Medical Conditions: Diabetes mellitus type 2 (since 2019), Asthma (since 2014). Current Medications: Metformin (500mg twice daily), Insulin (as directed). Recent Observations: blood_pressure: 138/84, weight: 176 lbs, blood_pressure: 124/79, weight: 165 lbs, blood_pressure: 130/83"
+  },
+  {
+    "instruction": "Tell me about diabetes from the patient records.",
+    "output": "Patient: Jeremy Johnson. Condition: Diabetes mellitus type 2. Status: active. Onset: 2019-08-18. Related findings: blood_pressure: 138/84, weight: 176 lbs, blood_pressure: 127/75. Treatment: Metformin (500mg twice daily), Insulin (as directed)"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Jeremy Johnson. Condition: Asthma. Status: active. Onset: 2014-09-08"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient James Collins, Age 23, Male. Medical Conditions: obesity (since 2020), Asthma (since 2013). Recent Observations: blood_pressure: 120/89, weight: 180 lbs, blood_pressure: 114/89, weight: 205 lbs, blood_pressure: 120/85"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: James Collins. Condition: obesity. Status: active. Onset: 2020-07-25"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: James Collins. Condition: Asthma. Status: active. Onset: 2013-08-11"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient Leah Shields, Age 54, Male. Medical Conditions: heart_disease (since 2009), obesity (since 2015). Recent Observations: blood_pressure: 136/86, weight: 165 lbs, blood_pressure: 132/83, weight: 177 lbs, blood_pressure: 116/89"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Leah Shields. Condition: heart_disease. Status: active. Onset: 2009-04-24"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Leah Shields. Condition: obesity. Status: active. Onset: 2015-08-20"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient Daniel Burton, Age 85, Male. Medical Conditions: chronic_kidney_disease (since 2010). Recent Observations: blood_pressure: 115/89, weight: 146 lbs, blood_pressure: 119/80, weight: 239 lbs, blood_pressure: 124/80"
+  },
+  {
+    "instruction": "Describe patient conditions found in the records.",
+    "output": "Patient: Daniel Burton. Condition: chronic_kidney_disease. Status: active. Onset: 2010-10-30"
+  },
+  {
+    "instruction": "What is diabetes mellitus?",
+    "output": "Diabetes mellitus is a chronic metabolic disorder characterized by persistently high blood sugar levels due to insufficient insulin production or ineffective insulin utilization. It can lead to serious complications including heart disease, stroke, kidney damage, and nerve damage."
+  },
+  {
+    "instruction": "Explain hypertension in simple terms.",
+    "output": "Hypertension, or high blood pressure, is a condition where the force of blood against artery walls is consistently too high. Normal blood pressure is less than 120/80 mmHg. Hypertension can damage blood vessels and increase risk of heart disease and stroke."
+  },
+  {
+    "instruction": "What are vital signs?",
+    "output": "Vital signs are measurements of basic body functions that provide essential information about a patient's physiological status. They include: blood pressure (force of blood against artery walls), heart rate (pulse), respiratory rate (breathing), temperature (body heat), and oxygen saturation (blood oxygen level)."
+  },
+  {
+    "instruction": "What is asthma?",
+    "output": "Asthma is a chronic respiratory condition characterized by inflammation and narrowing of the airways. Symptoms include wheezing, shortness of breath, chest tightness, and coughing. It can be triggered by allergens, exercise, cold air, or respiratory infections."
+  },
+  {
+    "instruction": "What is a FHIR bundle?",
+    "output": "A FHIR bundle is a collection of FHIR resources packaged together for transmission. Bundles can represent search results, history, or documents. They contain patient data, conditions, observations, medications, and other healthcare information in a standardized format."
+  }
+]
